@@ -1,0 +1,24 @@
+{
+  "name": "safari-lab",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:safari": "playwright test --project=webkit",
+    "codegen": "playwright codegen --browser=webkit http://localhost:3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muhazAhmed/safari-lab.git"
+  },
+  "author": "Muhaz Ahmed",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/muhazAhmed/safari-lab/issues"
+  },
+  "homepage": "https://github.com/muhazAhmed/safari-lab#readme",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0"
+  }
+}
